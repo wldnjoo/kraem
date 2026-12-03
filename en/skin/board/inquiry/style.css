@@ -1,0 +1,6 @@
+#bo_w .btn_confirm { }
+#bo_w .btn_submit { padding: 0px 20px; }
+#bo_w .btn_cancel { }
+#bo_w .btn_cancel:focus, #bo_w .btn_cancel:hover { }
+#bo_w .frm_file { }
+#bo_w .required, #bo_w textarea.required { }

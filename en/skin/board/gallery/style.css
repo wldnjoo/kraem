@@ -1,0 +1,29 @@
+#bo_gall h2 { margin: 0px; padding: 0px; width: 1px; height: 1px; font-size: 0px; line-height: 0; overflow: hidden; }
+#bo_gall #gall_ul { padding: 0px; list-style: none; zoom: 1; }
+#bo_gall #gall_ul::after { display: block; visibility: hidden; clear: both; content: ""; }
+#bo_gall .gall_box { position: relative; border: 1px solid rgb(204, 204, 204); background: rgb(255, 255, 255); border-radius: 0px 0px 2px 2px; }
+#bo_gall .gall_li .gall_chk { position: absolute; top: 0px; left: 0px; padding: 5px; }
+#bo_gall .gall_img { border-bottom: 1px solid rgb(238, 238, 238); width: 100%; padding: 0px; overflow: hidden !important; }
+#bo_gall .gall_img a, #bo_gall .gall_img .no_image, #bo_gall .gall_img .is_notice { display: block; }
+#bo_gall .gall_img img, #bo_gall .gall_img a img { width: 100%; height: auto; display: block; }
+#bo_gall .gall_text_href { margin: 20px 0px; }
+#bo_gall .gall_text_href a { font-weight: bold; }
+#bo_gall .bo_tit { display: block; font-weight: bold; color: rgb(0, 0, 0); font-size: 1.083em; text-align: center; }
+#bo_gall li.empty_list { padding: 85px 0px; text-align: center; }
+#bo_gall { position: relative; }
+#bo_gall::after { display: block; visibility: hidden; clear: both; content: ""; }
+#bo_gall h2 { margin: 0px; padding: 0px; width: 1px; height: 1px; font-size: 0px; line-height: 0; overflow: hidden; }
+#bo_gall #gall_ul { display: flex; flex-wrap: wrap; gap: 20px; }
+#bo_gall #gall_ul::after { display: block; visibility: hidden; clear: both; content: ""; }
+#bo_gall .gall_li { width: calc(25% - 15px); font-size: 18px; word-break: keep-all; }
+#bo_gall .gall_li:nth-child(4n) { margin-right: 0%; }
+#bo_gall .gall_li .gall_chk { position: absolute; top: 0px; left: 0px; padding: 5px; z-index: 8; }
+#bo_gall .gall_box { position: relative; background: rgb(255, 255, 255); overflow: hidden; }
+#bo_gall .gall_img { width: 100%; aspect-ratio: 2 / 1.5; overflow: hidden; border: 1px solid rgb(221, 221, 221); padding: 0px; box-sizing: border-box; }
+#bo_gall .gall_img a { display: block; width: 100%; height: 100%; }
+#bo_gall .gall_img img, #bo_gall .gall_img a img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#bo_gall .gall_text_href { padding: 0px 16px; text-align: center; }
+@media (max-width: 790px) {
+#bo_gall #gall_ul { gap: 20px 15px; }
+#bo_gall .gall_li { width: calc(50% - 7.5px); }
+}
