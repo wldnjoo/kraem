@@ -1,0 +1,9 @@
+#bo_list a.btn_b01 { }
+#bo_list a.btn_b01:focus, #bo_list a.btn_b01:hover { }
+#bo_v a.btn_b01 { }
+#bo_v a.btn_b01:focus, #bo_v a.btn_b01:hover { }
+#bo_list .tbl_head01 { }
+#bo_list .tbl_head01 caption { }
+#bo_list .tbl_head01 thead th { }
+#bo_list .tbl_head01 td { }
+#bo_list .tbl_head01 a { }
